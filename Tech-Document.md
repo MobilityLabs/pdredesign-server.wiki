@@ -1,23 +1,19 @@
-#Sitewide
-##Existing
+# Sitewide
+## Existing
 Invitation system
 * Simplified
 
-Landing Page
-
-Home
-* Updated to be more action focused
-
-FAQ
-* Updated with new tools information
+Landing Page   
+Home * Updated to be more action focused    
+FAQ * Updated with new tools information   
 User Accounts
 * User Type: District or Network Partner
-User Permissions: Facilitator, Participant, or Viewer
-* Viewer account type could be replaced by “Share” link functionality
+* User Permissions: Facilitator, Participant, or Viewer
+** Viewer account type could be replaced by “Share” link functionality
 * District users can be facilitator or participant
 * Network partner users can only be facilitator
 
-New
+## New
 Event based analytics
 Invitations sent & accepted
 User type as custom dimension
