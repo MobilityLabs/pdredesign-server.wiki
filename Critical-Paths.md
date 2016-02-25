@@ -30,7 +30,7 @@
 * View report
   * Prioritize schema categories (coded by color, denote deep dive, # products)
     * Select schema category row to explore EdSurge products & resources
-      * 
+      * ![](https://lh4.googleusercontent.com/T6uh3bln8J8LMLHqwoG-EhN63DTbkXg1Ftzrd1hGmWqx8WrPSq-pOeGA0vjhgg8ywYDFPfrcfX7uuxHLRjXYyPWPAL-3T7YoeZmg9AYAhPPGLkHPwrKwbE8huUli-cqA6BURzYEg)
   * View products by cost and by usage
     * Gaps & overlaps?
   * Add High-Level Takeaways
