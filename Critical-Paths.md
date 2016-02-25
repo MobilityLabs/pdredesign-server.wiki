@@ -10,7 +10,7 @@
   * Facilitate Inventory modal appears (name, deadline, district)
   * Input known product & data information
   * Tag users to add information
-    * 
+    * ![](https://lh3.googleusercontent.com/A8P2xFQ1yu9qZIh4gOsSFAowFtGvlR11cFdoewbPNQPxkcAhGTOldhlPloHM0SPrUJIbPCIGmoj8zcmm07ja4ZarXbVDKBBNEnoXD0b_UPIz7eGMqI-7LGZY08lRGPVzZqc760wo)
     * Ability to tag/add new participant
     * Ability to tag existing participant
 * Review invited participants (sketches)
