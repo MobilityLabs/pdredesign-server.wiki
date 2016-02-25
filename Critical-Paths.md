@@ -10,6 +10,7 @@
   * Facilitate Inventory modal appears (name, deadline, district)
   * Input known product & data information
   * Tag users to add information
+    * ![](https://drive.google.com/open?id=0Bw4mIkwr2DlaWnNfc0V1NDdLdnM)
     * Ability to tag/add new participant
     * Ability to tag existing participant
 * Review invited participants (sketches)
