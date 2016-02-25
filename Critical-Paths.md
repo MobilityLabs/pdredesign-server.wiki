@@ -17,6 +17,7 @@
   * Before sending emails: Review participants tagged in inventory & add new
     * ![](https://lh3.googleusercontent.com/pmjFlFScOjlmhYLFN4Z0_BE2Z1dOiF2e_raxJRqBFnY9lJgyATErGMaCcRomfysOeJ9bMFNGkLIktv7atCZi3fFXMc6jjGPhvZHAwG0NmhMhl8dq_2Ulw6UN_jJS5Dpkub_A8U-R)
   * After sending emails: Check progress & send reminders
+    * ![](https://lh3.googleusercontent.com/QmY_JzeTUQH1iIYNwc1aBSiR1W2iHOlpjBF6sytc-ekOwVPtKUsBN7yWnZsXF_vVD5wanqqXtPMzfIZTXjLhSOkYD2U324NRxr3SMi4Ci6H0Ly45gxfCFIIkzyDMAxEkG65gGnDY)
 * Log out & chill (plan / schedule Assessment offline)
 * Receive notification that participants have completed inventory
 * Log in & return to tool
