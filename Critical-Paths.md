@@ -10,11 +10,12 @@
   * Facilitate Inventory modal appears (name, deadline, district)
   * Input known product & data information
   * Tag users to add information
-    * ![](https://drive.google.com/open?id=0Bw4mIkwr2DlaWnNfc0V1NDdLdnM)
+    * 
     * Ability to tag/add new participant
     * Ability to tag existing participant
 * Review invited participants (sketches)
   * Before sending emails: Review participants tagged in inventory & add new
+    * ![](https://lh3.googleusercontent.com/pmjFlFScOjlmhYLFN4Z0_BE2Z1dOiF2e_raxJRqBFnY9lJgyATErGMaCcRomfysOeJ9bMFNGkLIktv7atCZi3fFXMc6jjGPhvZHAwG0NmhMhl8dq_2Ulw6UN_jJS5Dpkub_A8U-R)
   * After sending emails: Check progress & send reminders
 * Log out & chill (plan / schedule Assessment offline)
 * Receive notification that participants have completed inventory
