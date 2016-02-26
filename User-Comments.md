@@ -32,3 +32,20 @@
   * JPS: “We were focused on capturing specific costs related to PD dollars. We need ability to look at ROI on PD investments with system view.”
   * SPS: Ability to filter / sort by purpose - EdSurge Schema
 
+* Users can download or share the inventory
+  * Audience: 
+    * Cabinet: district-wide technology committee, superintendent, assistant superintendent director of technology, and business team
+    * Principals and central office team
+  * Format: 
+    * User friendly snapshot or summary - not Excel. PDF or link would be fine - link is live data, but people still like to print things out
+    * PDF report
+
+## Validating Designs
+* Add Product Entry: 4/4
+* Add Participants: 4/4 (uncertain what would happen after adding)
+* View Options: 2/4 (2 guessed product criteria / compatibility)
+* Checkboxes: 2/4
+* Tag User: 2/3
+* Complete: 4/4
+* What’s next: 3/4 
+
