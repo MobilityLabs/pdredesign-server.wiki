@@ -1,4 +1,4 @@
-# Facilitator Critical Path
+# Facilitator Critical Path Data & Tech Tool
 * Public page: About This Tool (sketches)
   * Read Content: Tool purpose, What it can do for you, Steps 
   * Select Get Started
@@ -13,7 +13,7 @@
     * ![](https://lh3.googleusercontent.com/A8P2xFQ1yu9qZIh4gOsSFAowFtGvlR11cFdoewbPNQPxkcAhGTOldhlPloHM0SPrUJIbPCIGmoj8zcmm07ja4ZarXbVDKBBNEnoXD0b_UPIz7eGMqI-7LGZY08lRGPVzZqc760wo)
     * Ability to tag/add new participant
     * Ability to tag existing participant
-* Review invited participants (sketches)
+* Review invited participants ([sketches](https://drive.google.com/open?id=0B0Mmq4JClRgSbG9tMV9aU1c4YnM))
   * Before sending emails: Review participants tagged in inventory & add new
     * ![](https://lh3.googleusercontent.com/pmjFlFScOjlmhYLFN4Z0_BE2Z1dOiF2e_raxJRqBFnY9lJgyATErGMaCcRomfysOeJ9bMFNGkLIktv7atCZi3fFXMc6jjGPhvZHAwG0NmhMhl8dq_2Ulw6UN_jJS5Dpkub_A8U-R)
   * After sending emails: Check progress & send reminders
