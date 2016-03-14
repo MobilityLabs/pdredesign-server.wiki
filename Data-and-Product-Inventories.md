@@ -4,3 +4,4 @@
 
 # Product Inventory
 ![](https://lh3.googleusercontent.com/2RiZ7UA5VPGiMlhbp-QgjKeZtB9vtXc2xUNSpnA17KgY-TlBSkDPQZyjjER6YtEvVdlCgX2PMHDdbXlOcyLtxlzDf9onzkjOwPQX_XOL1BcMju8AG5WN9CWgYdudOY1VadlMJXlJ)
+![](https://lh3.googleusercontent.com/8C8F1ihf7Vw04uTvI6x8xhc4wiIBV6Gb7x_J2tj6xv78k-rzblAxsDFcFRqVnPa1nbuX0MXsLBT9dNqdw0YG7HS4FDr9iKB96oQsCy6OCsO0Py1I7J4Fpy4hGGOqpu1kVotfSZbt)
