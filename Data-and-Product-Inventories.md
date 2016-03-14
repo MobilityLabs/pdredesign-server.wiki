@@ -3,4 +3,4 @@
 ![](https://lh3.googleusercontent.com/-xWvz3AzSWclcbmRKUUBkENy9-e6o1YgNm1BsMZN94EB9TZrgsPfOW-u61bH85AWAsKRwXYH11XDPIh1JXsm6Oi6oDeWVxCMKrJR-0tzOQPVV1JZglBWptpG3qxDuPkcEYgXZGSt)
 
 # Product Inventory
-![](blob:https%3A//docs.google.com/9aa11a71-0c93-4e46-9f7f-62c2271189f2)
+![](https://lh3.googleusercontent.com/2RiZ7UA5VPGiMlhbp-QgjKeZtB9vtXc2xUNSpnA17KgY-TlBSkDPQZyjjER6YtEvVdlCgX2PMHDdbXlOcyLtxlzDf9onzkjOwPQX_XOL1BcMju8AG5WN9CWgYdudOY1VadlMJXlJ)
