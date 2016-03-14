@@ -12,7 +12,7 @@ The landscape analysis may be used to:
 # About the Process
 ## Setup
 Learn about the landscape analysis process and get started. As the facilitator, you’ll add district professional development goals, tool learning questions, and lead your team through the process.
-## Inventory
+## [Inventory](https://github.com/MobilityLabs/pdredesign-server/wiki/Data-and-Product-Inventories)
 An inventory of existing products and data systems that impact teaching and professional learning. This is completed collaboratively by a small team of participants that may include a PD lead, tech lead, finance lead, and others.
 ## Invite
 After you fill out the areas of the inventory you know, send invitations to participants to contribute to get the complete picture. You’ll be able to track progress, send reminders, and review the inventory.
