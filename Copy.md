@@ -18,5 +18,12 @@ Show names rather than icons? Limit to 3 and then View Dashboard
 
 Ability to Download / Share [below Save & Continue]
 
+## Inventories Summary View
+Product → Product Inventory
+Data → Data Systems Inventory
+Show/Hide Options → Show/Hide Column View Options
+Note change in column titles below
+Tag a User → Tag Participant
+
 
 # Assessment Copy
