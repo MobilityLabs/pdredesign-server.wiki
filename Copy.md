@@ -22,7 +22,7 @@ Ability to Download / Share [below Save & Continue]
 Product → Product Inventory
 Data → Data Systems Inventory
 Show/Hide Options → Show/Hide Column View Options
-Note change in column titles below
+* Note change in [Product Inventory](https://github.com/MobilityLabs/pdredesign-server/wiki/Data-and-Product-Inventories#product-inventory)
 Tag a User → Tag Participant
 
 
