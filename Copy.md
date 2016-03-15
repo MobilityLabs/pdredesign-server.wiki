@@ -34,3 +34,26 @@ Tag a User → Tag Participant
 
 * Name → Assessment Name (suggested title: District Name / Tech Assessment / Year)
 
+## Tool Header
+Align on progress and priorities. This assessment helps guide and document an in-person conversation about how effectively existing products and data systems are supporting teaching. 
+
+This is completed by a designated facilitator during one or more in-person meetings with the team that participated in the inventory. You may want to invite others from your district or a trusted partner to join the conversation. You may also preview the assessment or save responses to return later. For each category, you may decide whether to respond at the high level or deep dive. 
+
+Saved Answers → Saved Responses
+Participating → Participants
+
+## Each Question
+Evidence → Notes
+Placeholder Text [same as RA]: Write notes from the discussion, including evidence to support the score and any follow up items.
+Rating scale: 
+Non-Existent
+Emerging
+Functioning
+Optimizing
+Skip
+Deep Dive: 
+Sub-Catagory → Sub-Category
+View definitions below each sub-category
+Include category-level rating at the end (self-reported “total”)
+Add Product Modal
+Add to List → Save
