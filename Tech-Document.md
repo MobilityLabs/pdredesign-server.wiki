@@ -9,8 +9,8 @@
   * Updated with new tools information
 * User Accounts
   * User Type: District or Network Partner
-  * User Permissions: Facilitator, Participant, or Viewer
-    * Viewer account type could be replaced by “Share” link functionality
+  * User Permissions: Facilitator, Participant ~~, or Viewer~~
+    * Viewer unnecessary because “Share” link functionality
   * District users can be facilitator or participant
   * Network partner users can only be facilitator
 
