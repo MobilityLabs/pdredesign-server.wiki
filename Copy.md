@@ -3,6 +3,7 @@
 ## Facilitate New Inventory
 * Facilitate the Data & Tech Landscape Analysis for your district by creating a new inventory. 
   * Name → Inventory Name (suggested title: District Name / Tech Inventory / Year)
+![](https://lh3.googleusercontent.com/zknfvXiUna4jyI_F5i8eFEACDt-yUj5wcuOwTb5YrO9JZEILsdmmnRcWSrvVZ712YiwBT-OAbTwL58wteu72ZE8sZ3OSNXtS5Qs_1lJNRBpqB3YzbzRjR-PhNb8B0_2o9h7breC2)
 
 ## Tool Header
 
