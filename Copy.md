@@ -1,3 +1,5 @@
+# Inventory Copy
+
 ## Facilitate New Inventory
 * Facilitate the Data & Tech Landscape Analysis for your district by creating a new inventory. 
   * Name → Inventory Name (suggested title: District Name / Tech Inventory / Year)
@@ -16,3 +18,4 @@ Show names rather than icons? Limit to 3 and then View Dashboard
 Ability to Download / Share [below Save & Continue]
 
 
+# Assessment Copy
