@@ -57,3 +57,13 @@ Participating → Participants
   * Include category-level rating at the end (self-reported “total”)
 * Add Product Modal
   * Add to List → Save
+
+## Schema [(Submitted Version)](https://docs.google.com/spreadsheets/d/1a_Zx1IL1ztup1WPTXS3Md_8GTVayt6mqNmbdfJZnS3w/edit#gid=0)
+The purpose of the PD schema is to start and structure a conversation between district leads about how effectively their current products and systems enable effective PD. The schema is designed to cover baseline components of an effective system to help districts shape their own vision for PD and assess capacity. 
+
+The ultimate goal is to help move forward their vision for PD through open dialogue, so districts go from:
+* “Oh my gosh we have so much going on and none of it is aligned in a thoughtful way”
+
+to:
+
+* “We would never buy a product that doesn't move vision forward. We establish the vision before we pick tech products, never in reverse”
