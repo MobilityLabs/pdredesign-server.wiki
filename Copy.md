@@ -43,17 +43,17 @@ Saved Answers → Saved Responses
 Participating → Participants
 
 ## Each Question
-Evidence → Notes
-Placeholder Text [same as RA]: Write notes from the discussion, including evidence to support the score and any follow up items.
-Rating scale: 
-Non-Existent
-Emerging
-Functioning
-Optimizing
-Skip
-Deep Dive: 
-Sub-Catagory → Sub-Category
-View definitions below each sub-category
-Include category-level rating at the end (self-reported “total”)
-Add Product Modal
-Add to List → Save
+* Evidence → Notes
+* Placeholder Text [same as RA]: Write notes from the discussion, including evidence to support the score and any follow up items.
+* Rating scale: 
+  * Non-Existent
+  * Emerging
+  * Functioning
+  * Optimizing
+  * Skip
+* Deep Dive: 
+  * Sub-Catagory → Sub-Category
+  * View definitions below each sub-category
+  * Include category-level rating at the end (self-reported “total”)
+* Add Product Modal
+  * Add to List → Save
