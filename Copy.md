@@ -28,3 +28,9 @@ Tag a User → Tag Participant
 
 
 # Assessment Copy
+##Facilitate New Assessment
+* Facilitate the Data & Tech Landscape Analysis for your district by creating a new assessment. 
+![](https://lh5.googleusercontent.com/rg9XoOmaMqRhP3bdkhtagyo0m0phnm2IBnr3iP_NKEmJYJsiV8oiC69lbjf158VVyMHfQ7B1BAbt_J_RKuWdDKItDclBM2q2C6-1ETUmMXSzcwrWeQlZUTlhlo70UojWS7IwvA7J)
+
+* Name → Assessment Name (suggested title: District Name / Tech Assessment / Year)
+
