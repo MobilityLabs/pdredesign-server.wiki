@@ -1,4 +1,4 @@
-# About Data & Tech Landscape Analysis
+# About the Data & Tech Landscape Analysis
 
 The PD Data & Technology Landscape Analysis is a free tool for school districts to get the big picture of their data and technology systems that support professional learning. Central office staff from across departments collaborate in the tool as a team to understand how current data systems, technology infrastructure, and product purchases are supporting teachers. The landscape analysis includes an inventory of products and data systems as well as an analysis of how effectively technology is aligned to district needs and goals. 
 
