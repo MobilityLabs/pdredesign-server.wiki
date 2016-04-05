@@ -28,7 +28,7 @@
 * Field types include Select One, Select Multiple, and Open Text Box
 * Users can check box for a row to:
   * Tag Participant: Adds participant to district (send email in next step)
-  * Edit entry: Opens Product Entry / Data Entry modal (only enabled if single row is selected)
+  * Edit entry: ~~Opens Product Entry / Data Entry modal (only enabled if single row is selected)~~ Changed to inline editing
   * Delete entry: Opens “Are you sure?” modal
 
 # Whole Inventory
