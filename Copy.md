@@ -9,7 +9,7 @@
 
 Get the big picture. This inventory helps capture all the products and data systems that impact professional learning across multiple departments, including learning management systems, student information systems, evaluation systems, and more. 
 
-This is completed collaboratively by a small team of participants that may include a PD lead, tech lead, finance lead, and others. Fill out what you know and add participants to contribute. 
+This is completed collaboratively by a small team of participants that may include a PD lead, tech lead, finance lead, and others. Fill out what you know ~~and add participants to contribute~~ about your organization's data and tech products. 
 
 Organized by → Facilitated by 
 Add Organizers → Add Facilitators
