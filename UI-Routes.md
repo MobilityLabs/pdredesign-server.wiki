@@ -1,18 +1,99 @@
-# Existing Routes
+# UI Routes
 
-## Unscoped
+## Existing and unscoped routes
 
-```
-/grant/:token
-/privacy
-/logout
-/login
-/login{redirect:.*}
-/reset
-/reset/:token
-/invitations/:token
-/partners
-/home
-/faqs?role&topic
-/
-```
+### `/`
+ - Needs authentication: false
+
+### `/administrators`
+ - Needs authentication: false
+
+### `/educators`
+ - Needs authentication: false
+
+### `/faqs?role&topic`
+ - Needs authentication: false
+
+### `/grant/:token`
+ - Needs authentication: true
+
+### `/home`
+ - Needs authentication: true
+
+### `/invitations/:token`
+ - Needs authentication: false
+
+### `/login`
+ - Needs authentication: false
+
+### `/login{redirect:.*}`
+ - Needs authentication: false
+
+### `/logout`
+- Needs authentication: false
+
+### `/networks`
+ - Needs authentication: false
+ - Is network partner: true
+
+### `/partners`
+- Needs authentication: false
+
+### `/privacy`
+- Needs authentication: false
+
+### `/reset`
+ - Needs authentication: false
+
+### `/reset/:token`
+ - Needs authentication: false
+
+### `/settings`
+ - Needs authentication: true
+
+### `/signup`
+ - Needs authentication: false
+
+### `/terms-of-use`
+ - Needs authentication: false
+
+## Assessments
+
+### `/assessments`
+ - Needs authentication: true
+
+### `/assessments/:assessment_id/consensus`
+ - Needs authentication: true
+
+### `/assessments/:assessment_id/consensus/:response_id`
+ - Needs authentication: true
+
+### `/assessments/:asssessment_id/responses`
+ - Needs authentication: true
+
+### `/assessments/:assessment_id/responses/:response_id`
+ - Needs authentication: true
+
+### `/assessments/:id/assign`
+ - Needs authentication: true
+
+### `/assessments/:id/dashboard`
+ - Needs authentication: true
+
+### `/assessments/:id/report`
+ - Needs authentication: true
+
+### `/assessments/shared/:token/report`
+ - Needs authentication: false
+ 
+
+## Inventories
+
+### `/inventories`
+ - Needs authentication: true
+
+### `/inventories/:id/assign`
+ - Needs authentication: true
+ 
+### `/inventories/:inventory_id/edit`
+ - Needs authentication: true
