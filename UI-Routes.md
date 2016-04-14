@@ -1,6 +1,6 @@
 # UI Routes
 
-Use this snippet to generate information on new route.  Place it at the top of the `HomeCtrl`.
+Use this snippet to generate information on new routes.  Place it at the top of the `HomeCtrl`.
 
     console.log(angular.toJson($state.get().sort(function(a, b) {
       return a['url'].localeCompare(b['url'])
