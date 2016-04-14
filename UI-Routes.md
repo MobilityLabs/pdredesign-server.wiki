@@ -1,6 +1,6 @@
 # UI Routes
 
-## Existing and unscoped routes
+## Unscoped routes
 
 ### `/`
  - Needs authentication: false
