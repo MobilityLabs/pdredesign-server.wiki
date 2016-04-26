@@ -115,3 +115,28 @@ Use this snippet to generate information on new routes.  Place it at the top of 
 
 ### `/analyses`
  - Needs authentication: true
+
+### `/analyses/:analysis_id/consensus`
+ - Needs authentication: true
+
+### `/analyses/:analysis_id/consensus/:response_id`
+ - Needs authentication: true
+
+### `/analyses/:asssessment_id/responses`
+ - Needs authentication: true
+
+### `/analyses/:analysis_id/responses/:response_id`
+ - Needs authentication: true
+
+### `/analyses/:analysis_id/assign`
+ - Needs authentication: true
+
+### `/analyses/:analysis_id/dashboard`
+ - Needs authentication: true
+
+### `/analyses/:analysis_id/report`
+ - Needs authentication: true
+
+### `/analyses/shared/:token/report`
+ - Needs authentication: false
+ 
