@@ -101,10 +101,10 @@ Use this snippet to generate information on new routes.  Place it at the top of 
 ### `/inventories/:id/assign`
  - Needs authentication: true
  
-### `/inventories/:inventory_id/edit`
+### `/inventories/:id/edit`
  - Needs authentication: true
 
-### `/inventories/:inventory_id/report`
+### `/inventories/:id/report`
  - Needs authentication: true
 
 ### `/inventories/shared/:inventory_share_token/report`
