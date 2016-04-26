@@ -109,3 +109,9 @@ Use this snippet to generate information on new routes.  Place it at the top of 
 
 ### `/inventories/shared/:inventory_share_token/report`
  - Needs authentication: false
+
+
+## Analyses
+
+### `/analyses`
+ - Needs authentication: true
