@@ -130,9 +130,11 @@ Use this snippet to generate information on new routes.  Place it at the top of 
 
 ### `/analyses/:analysis_id/assign`
  - Needs authentication: true
+ - State: `analysis_assign`
 
 ### `/analyses/:analysis_id/dashboard`
  - Needs authentication: true
+ - State: `analysis_dashboard`
 
 ### `/analyses/:analysis_id/report`
  - Needs authentication: true
