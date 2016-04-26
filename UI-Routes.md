@@ -137,6 +137,6 @@ Use this snippet to generate information on new routes.  Place it at the top of 
 ### `/analyses/:analysis_id/report`
  - Needs authentication: true
 
-### `/analyses/shared/:token/report`
+### `/analyses/shared/:analysis_share_token/report`
  - Needs authentication: false
  
