@@ -116,29 +116,29 @@ Use this snippet to generate information on new routes.  Place it at the top of 
 ### `/analyses`
  - Needs authentication: true
 
-### `/analyses/:analysis_id/consensus`
+### `/inventories/:inventory_id/analyses/:analysis_id/consensus`
  - Needs authentication: true
 
-### `/analyses/:analysis_id/consensus/:response_id`
+### `/inventories/:inventory_id/analyses/:analysis_id/consensus/:response_id`
  - Needs authentication: true
 
-### `/analyses/:analysis_id/responses`
+### `/inventories/:inventory_id/analyses/:analysis_id/responses`
  - Needs authentication: true
 
-### `/analyses/:analysis_id/responses/:response_id`
+### `/inventories/:inventory_id/analyses/:analysis_id/responses/:response_id`
  - Needs authentication: true
 
-### `/analyses/:analysis_id/assign`
+### `/inventories/:inventory_id/analyses/:analysis_id/assign`
  - Needs authentication: true
  - State: `analysis_assign`
 
-### `/analyses/:analysis_id/dashboard`
+### `/inventories/:inventory_id/analyses/:analysis_id/dashboard`
  - Needs authentication: true
  - State: `analysis_dashboard`
 
-### `/analyses/:analysis_id/report`
+### `/inventories/:inventory_id/analyses/:analysis_id/report`
  - Needs authentication: true
 
-### `/analyses/shared/:analysis_share_token/report`
+### `/inventories/:inventory_id/analyses/shared/:analysis_share_token/report`
  - Needs authentication: false
  
