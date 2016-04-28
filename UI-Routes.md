@@ -116,16 +116,16 @@ Use this snippet to generate information on new routes.  Place it at the top of 
 ### `/analyses`
  - Needs authentication: true
 
-### `/inventories/:inventory_id/analyses/:analysis_id/consensus`
+### `/inventories/:inventory_id/analyses/:analysis_id/analysis_consensus`
  - Needs authentication: true
 
 ### `/inventories/:inventory_id/analyses/:analysis_id/consensus/:response_id`
  - Needs authentication: true
 
-### `/inventories/:inventory_id/analyses/:analysis_id/responses`
+### `/inventories/:inventory_id/analyses/:analysis_id/analysis_responses`
  - Needs authentication: true
 
-### `/inventories/:inventory_id/analyses/:analysis_id/responses/:response_id`
+### `/inventories/:inventory_id/analyses/:analysis_id/analysis_responses/:response_id`
  - Needs authentication: true
 
 ### `/inventories/:inventory_id/analyses/:analysis_id/assign`
