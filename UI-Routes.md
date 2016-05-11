@@ -63,6 +63,20 @@ Use this snippet to generate information on new routes.  Place it at the top of 
 ### `/terms-of-use`
  - Needs authentication: false
 
+## About pages
+
+### `/about/pdredesign`
+ - Needs authentication: false
+
+### `/about/ra/assessment`
+ - Needs authentication: false
+
+### `/about/dt/inventory`
+ - Needs authentication: false
+
+### `/about/dt/analysis`
+ - Needs authentication: false
+
 ## Assessments
 
 ### `/assessments`
